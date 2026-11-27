@@ -13,7 +13,7 @@ app = FastAPI(
 
 raw_origins = os.getenv(
     "CORS_ORIGINS",
-    "http://localhost:3000,http://127.0.0.1:3000",
+    "http://localhost:3000,http://127.0.0.1:3000,https://mirror-studio-ruddy.vercel.app",
 )
 allowed_origins = [origin.strip() for origin in raw_origins.split(",") if origin.strip()]
 origin_regex = os.getenv("CORS_ORIGIN_REGEX", r"https://.*\.vercel\.app")

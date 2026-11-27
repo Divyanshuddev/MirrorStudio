@@ -3,8 +3,13 @@ import type { CategoryInfo, FrameMetadata, PhotoAdjustments } from "@/types";
 
 export const ALL_FRAMES: FrameMetadata[] = localFrames as FrameMetadata[];
 
+const DEFAULT_API_URL =
+  process.env.NODE_ENV === "production"
+    ? "https://mirrorstudio.onrender.com"
+    : "http://localhost:8000";
+
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || "http://localhost:8000";
+  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || DEFAULT_API_URL;
 
 const FAVORITES_KEY = "mirror_studio_favorites_v1";
 const PREFS_KEY = "mirror_studio_prefs_v1";

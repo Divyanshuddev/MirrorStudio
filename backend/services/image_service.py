@@ -11,7 +11,10 @@ from routes.frames import load_frames_data
 
 DEFAULT_PUBLIC_DIR = Path(__file__).resolve().parent.parent.parent / "frontend" / "public"
 PUBLIC_DIR = Path(os.getenv("FRAMES_PUBLIC_DIR", str(DEFAULT_PUBLIC_DIR))).resolve()
-FRONTEND_PUBLIC_URL = os.getenv("FRONTEND_PUBLIC_URL", "").rstrip("/")
+FRONTEND_PUBLIC_URL = os.getenv(
+    "FRONTEND_PUBLIC_URL",
+    "https://mirror-studio-ruddy.vercel.app",
+).rstrip("/")
 
 
 def _cover_crop(image: Image.Image, target_width: int, target_height: int) -> Image.Image:

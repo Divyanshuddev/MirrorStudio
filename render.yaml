@@ -11,6 +11,8 @@ services:
       - key: PYTHON_VERSION
         value: "3.12.8"
       - key: CORS_ORIGINS
-        value: "http://localhost:3000,http://127.0.0.1:3000"
+        value: "http://localhost:3000,http://127.0.0.1:3000,https://mirror-studio-ruddy.vercel.app"
       - key: CORS_ORIGIN_REGEX
         value: "https://.*\\.vercel\\.app"
+      - key: FRONTEND_PUBLIC_URL
+        value: "https://mirror-studio-ruddy.vercel.app"

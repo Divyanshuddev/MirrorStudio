@@ -1,5 +1,8 @@
 # Virtual Mirror Studio – 100+ Frames
 
+**Live App (Vercel):** https://mirror-studio-ruddy.vercel.app/  
+**Backend API (Render):** https://mirrorstudio.onrender.com/api/health
+
 A modern, privacy-first virtual smart mirror and digital photo booth web application built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, **HTML Canvas API**, and an optional **Python FastAPI + Pillow** backend.
 
 Users can open the site immediately—with **no login, no signup, and no database**—start their camera, try **100 unique decorative mirror frames** across 10 curated categories, edit brightness/contrast/zoom/orientation, and download high-resolution PNG or JPEG portraits with the selected frame composited into the final image.
