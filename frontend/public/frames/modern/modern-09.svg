@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M82 46 H1118 A30 30 0 0 1 1148 76 V824 A30 30 0 0 1 1118 854 H82 A30 30 0 0 1 52 824 V76 A30 30 0 0 1 82 46 Z" fill="#FFFFFF" fill-opacity="0.32" fill-rule="evenodd"/>
+        <g ><path d="M24 170 V42 Q24 24 42 24 H170" stroke="#242424" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M46 130 V54 Q46 46 54 46 H130" stroke="#C5A46D" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><path d="M24 170 V42 Q24 24 42 24 H170" stroke="#242424" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M46 130 V54 Q46 46 54 46 H130" stroke="#C5A46D" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><path d="M24 170 V42 Q24 24 42 24 H170" stroke="#242424" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M46 130 V54 Q46 46 54 46 H130" stroke="#C5A46D" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(0,900) scale(1,-1)"><path d="M24 170 V42 Q24 24 42 24 H170" stroke="#242424" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M46 130 V54 Q46 46 54 46 H130" stroke="#C5A46D" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+</svg>

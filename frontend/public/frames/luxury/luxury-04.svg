@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="goldMain" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F6E3A6"/><stop offset="28%" stop-color="#C99E48"/>
+          <stop offset="52%" stop-color="#FFF0BC"/><stop offset="76%" stop-color="#A67B28"/><stop offset="100%" stop-color="#E8C975"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M90 54 H1110 A28 28 0 0 1 1138 82 V818 A28 28 0 0 1 1110 846 H90 A28 28 0 0 1 62 818 V82 A28 28 0 0 1 90 54 Z" fill="url(#goldMain)" fill-rule="evenodd" opacity="0.92"/>
+        <path d="M0 0 H1200 V900 H0 Z M80 40 H1120 A34 34 0 0 1 1154 74 V826 A34 34 0 0 1 1120 860 H80 A34 34 0 0 1 46 826 V74 A34 34 0 0 1 80 40 Z" fill="#FBF8F1" fill-rule="evenodd" opacity="0.3"/>
+        <rect x="26" y="22" width="1148" height="856" rx="38" fill="none" stroke="#C5A46D" stroke-width="5" />
+        <rect x="44" y="38" width="1112" height="824" rx="32" fill="none" stroke="#FFF3D2" stroke-width="2.5" />
+        <rect x="62" y="54" width="1076" height="792" rx="28" fill="none" stroke="#8F6D2B" stroke-width="3" />
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M86 302 A514.0 240 0 0 1 1114 302 V844 H86 Z" fill="#1E1E1E" fill-rule="evenodd"/>
+        <path d="M86 302 A514 240 0 0 1 1114 302 V844 H86 Z" stroke="#525252" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M94 74 H1106 A8 8 0 0 1 1114 82 V818 A8 8 0 0 1 1106 826 H94 A8 8 0 0 1 86 818 V82 A8 8 0 0 1 94 74 Z" fill="#1F2937" fill-rule="evenodd"/>
+        <rect x="86" y="74" width="1028" height="752" rx="8" fill="none" stroke="#94A3B8" stroke-width="6" />
+        <path d="M540 52 L560 18 L600 38 L640 18 L660 52 Z" fill="#CBD5E1" stroke="#334155" stroke-width="3"/>
+        <g ><line x1="22" y1="78" x2="78" y2="22" stroke="#E2E8F0" stroke-width="6"/><line x1="22" y1="22" x2="78" y2="78" stroke="#94A3B8" stroke-width="6"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><line x1="22" y1="78" x2="78" y2="22" stroke="#E2E8F0" stroke-width="6"/><line x1="22" y1="22" x2="78" y2="78" stroke="#94A3B8" stroke-width="6"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><line x1="22" y1="78" x2="78" y2="22" stroke="#E2E8F0" stroke-width="6"/><line x1="22" y1="22" x2="78" y2="78" stroke="#94A3B8" stroke-width="6"/></g>
+<g transform="translate(0,900) scale(1,-1)"><line x1="22" y1="78" x2="78" y2="22" stroke="#E2E8F0" stroke-width="6"/><line x1="22" y1="22" x2="78" y2="78" stroke="#94A3B8" stroke-width="6"/></g>
+</svg>

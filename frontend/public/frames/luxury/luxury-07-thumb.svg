@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+        <linearGradient id="goldMain" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F6E3A6"/><stop offset="28%" stop-color="#C99E48"/>
+          <stop offset="52%" stop-color="#FFF0BC"/><stop offset="76%" stop-color="#A67B28"/><stop offset="100%" stop-color="#E8C975"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M120 465 A480 365 0 1 0 1080 465 A480 365 0 1 0 120 465 Z" fill="url(#goldMain)" fill-rule="evenodd"/>
+        <ellipse cx="600" cy="465" rx="480" ry="365" stroke="#6E4D14" stroke-width="6" fill="none"/>
+        <ellipse cx="600" cy="465" rx="506" ry="388" stroke="#FFF4C8" stroke-width="3" fill="none"/>
+        <g transform="translate(600,72)">
+          <path d="M0 0 C-70 -48 -140 -26 -110 18 C-80 54 -24 22 0 10 C24 22 80 54 110 18 C140 -26 70 -48 0 0 Z" fill="url(#goldMain)" stroke="#6E4D14" stroke-width="4"/>
+          <circle cx="0" cy="6" r="18" fill="#FFF2BF" stroke="#6E4D14" stroke-width="4"/>
+        </g>
+</svg>

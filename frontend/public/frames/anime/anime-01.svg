@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="winWall" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#6E553F"/><stop offset="50%" stop-color="#584331"/><stop offset="100%" stop-color="#443324"/>
+        </linearGradient>
+        <linearGradient id="winWood" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#B99873"/><stop offset="55%" stop-color="#967756"/><stop offset="100%" stop-color="#74583D"/>
+        </linearGradient>
+        <linearGradient id="curtainCloth" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#F9F6EE"/><stop offset="45%" stop-color="#E7E1D3"/><stop offset="100%" stop-color="#CFC7B6"/>
+        </linearGradient>
+        <linearGradient id="rodMetal" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#CFCAC0"/><stop offset="50%" stop-color="#8A8378"/><stop offset="100%" stop-color="#4F4941"/>
+        </linearGradient>
+  </defs>
+
+        <!-- Outer wooden plank cabin wall -->
+        <path d="M0 0 H1200 V900 H0 Z M90 76 H1110 V824 H90 Z" fill="url(#winWall)" fill-rule="evenodd"/>
+        <line x1="60" y1="0" x2="60" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="60" y1="824" x2="60" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="155" y1="0" x2="155" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="155" y1="824" x2="155" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="250" y1="0" x2="250" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="250" y1="824" x2="250" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="345" y1="0" x2="345" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="345" y1="824" x2="345" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="440" y1="0" x2="440" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="440" y1="824" x2="440" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="535" y1="0" x2="535" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="535" y1="824" x2="535" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="630" y1="0" x2="630" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="630" y1="824" x2="630" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="725" y1="0" x2="725" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="725" y1="824" x2="725" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="820" y1="0" x2="820" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="820" y1="824" x2="820" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="915" y1="0" x2="915" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="915" y1="824" x2="915" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="1010" y1="0" x2="1010" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="1010" y1="824" x2="1010" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="1105" y1="0" x2="1105" y2="76" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="1105" y1="824" x2="1105" y2="900" stroke="#3B2B1E" stroke-width="3" opacity="0.75"/><line x1="0" y1="110" x2="90" y2="110" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="110" x2="1200" y2="110" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="220" x2="90" y2="220" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="220" x2="1200" y2="220" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="330" x2="90" y2="330" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="330" x2="1200" y2="330" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="440" x2="90" y2="440" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="440" x2="1200" y2="440" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="550" x2="90" y2="550" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="550" x2="1200" y2="550" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="660" x2="90" y2="660" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="660" x2="1200" y2="660" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="770" x2="90" y2="770" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/><line x1="1110" y1="770" x2="1200" y2="770" stroke="#3B2B1E" stroke-width="2.5" opacity="0.55"/>
+
+        <!-- Recessed wooden window frame casing -->
+        <rect x="90" y="76" width="1020" height="748" rx="0" fill="none" stroke="#3D2B1D" stroke-width="8" />
+        <rect x="64" y="48" width="1072" height="28" fill="url(#winWood)" stroke="#3B2B1E" stroke-width="3"/>
+
+        <!-- Left open casement window wing in perspective -->
+        <polygon points="94,82 162,118 162,784 94,820" fill="url(#winWood)" stroke="#3B2B1E" stroke-width="3"/>
+        <polygon points="108,108 148,128 148,320 108,312" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <polygon points="108,334 148,340 148,548 108,554" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <polygon points="108,576 148,568 148,762 108,790" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <!-- Left hinges & handle -->
+        <rect x="92" y="160" width="12" height="32" rx="2" fill="#5A554E" stroke="#24201C" stroke-width="2"/>
+        <rect x="92" y="700" width="12" height="32" rx="2" fill="#5A554E" stroke="#24201C" stroke-width="2"/>
+        <path d="M156 426 Q172 444 156 462" stroke="#4A453E" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+        <!-- Right open casement window wing in perspective -->
+        <polygon points="1106,82 1038,118 1038,784 1106,820" fill="url(#winWood)" stroke="#3B2B1E" stroke-width="3"/>
+        <polygon points="1092,108 1052,128 1052,320 1092,312" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <polygon points="1092,334 1052,340 1052,548 1092,554" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <polygon points="1092,576 1052,568 1052,762 1092,790" fill="#DCEEFF" fill-opacity="0.28" stroke="#4D3725" stroke-width="2.5"/>
+        <!-- Right hinges & handle -->
+        <rect x="1096" y="160" width="12" height="32" rx="2" fill="#5A554E" stroke="#24201C" stroke-width="2"/>
+        <rect x="1096" y="700" width="12" height="32" rx="2" fill="#5A554E" stroke="#24201C" stroke-width="2"/>
+        <path d="M1044 426 Q1028 444 1044 462" stroke="#4A453E" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+        <!-- Chunky Wooden Sill at bottom -->
+        <rect x="48" y="820" width="1104" height="38" rx="3" fill="url(#winWood)" stroke="#3B2B1E" stroke-width="3"/>
+        <line x1="52" y1="826" x2="1148" y2="826" stroke="#D2B694" stroke-width="2.5" opacity="0.7"/>
+        <rect x="64" y="858" width="1072" height="14" fill="#2A1D13" opacity="0.45"/>
+
+        <!-- Curtain Rod & Finials across top -->
+        <rect x="38" y="28" width="1124" height="12" rx="6" fill="url(#rodMetal)" stroke="#322E29" stroke-width="2"/>
+        <circle cx="32" cy="34" r="14" fill="url(#rodMetal)" stroke="#322E29" stroke-width="2.5"/>
+        <circle cx="1168" cy="34" r="14" fill="url(#rodMetal)" stroke="#322E29" stroke-width="2.5"/>
+        <rect x="78" y="34" width="12" height="22" fill="#5A534B" stroke="#2B2723" stroke-width="2"/>
+        <rect x="1110" y="34" width="12" height="22" fill="#5A534B" stroke="#2B2723" stroke-width="2"/>
+
+        <!-- Flowing sheer white curtain on left side -->
+        <path d="M62 42 Q132 46 212 42 C188 220 158 380 132 540 C112 650 118 735 124 810 Q74 824 22 800 C36 560 44 290 62 42 Z" fill="url(#curtainCloth)" stroke="#9A9284" stroke-width="2.5"/>
+        <path d="M92 44 C82 260 66 540 52 806" stroke="#B6AEA0" stroke-width="3" fill="none"/>
+        <path d="M134 44 C122 250 100 500 84 812" stroke="#C5BEB0" stroke-width="3" fill="none"/>
+        <path d="M174 44 C156 210 134 390 108 610" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8" fill="none"/>
+        <ellipse cx="78" cy="34" rx="7" ry="11" fill="none" stroke="#4A453E" stroke-width="3.5"/><ellipse cx="108" cy="34" rx="7" ry="11" fill="none" stroke="#4A453E" stroke-width="3.5"/><ellipse cx="138" cy="34" rx="7" ry="11" fill="none" stroke="#4A453E" stroke-width="3.5"/><ellipse cx="168" cy="34" rx="7" ry="11" fill="none" stroke="#4A453E" stroke-width="3.5"/><ellipse cx="198" cy="34" rx="7" ry="11" fill="none" stroke="#4A453E" stroke-width="3.5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M130 450 A470 355 0 1 0 1070 450 A470 355 0 1 0 130 450 Z" fill="#1E3A8A" fill-rule="evenodd"/>
+        <ellipse cx="600" cy="450" rx="540" ry="412" stroke="#DC2626" stroke-width="24" fill="none"/>
+        <ellipse cx="600" cy="450" rx="510" ry="388" stroke="#E2E8F0" stroke-width="20" fill="none"/>
+        <ellipse cx="600" cy="450" rx="480" ry="364" stroke="#DC2626" stroke-width="18" fill="none"/>
+        <polygon points="600.0,16.0 606.5,35.1 626.6,35.3 610.5,47.4 616.5,66.7 600.0,55.0 583.5,66.7 589.5,47.4 573.4,35.3 593.5,35.1" fill="#FFFFFF"/>
+</svg>

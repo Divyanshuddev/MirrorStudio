@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M98 70 H1102 A16 16 0 0 1 1118 86 V814 A16 16 0 0 1 1102 830 H98 A16 16 0 0 1 82 814 V86 A16 16 0 0 1 98 70 Z" fill="#FEF08A" fill-rule="evenodd"/>
+        <rect x="82" y="70" width="1036" height="760" rx="16" fill="none" stroke="#18181B" stroke-width="8" />
+        <polygon points="18,22 140,12 126,64 28,74" fill="#EF4444" stroke="#18181B" stroke-width="4"/>
+        <text x="80" y="54" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="24" fill="#FFFFFF">POW!</text>
+        <polygon points="1056,826 1178,816 1168,880 1044,872" fill="#3B82F6" stroke="#18181B" stroke-width="4"/>
+        <text x="1112" y="860" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="24" fill="#FFFFFF">BAM!</text>
+</svg>

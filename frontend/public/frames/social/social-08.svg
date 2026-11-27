@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M108 68 H1092 L1126 102 V798 L1092 832 H108 L74 798 V102 Z" fill="#18181B" fill-opacity="0.9" fill-rule="evenodd"/>
+        <path d="M108 68 H1092 L1126 102 V798 L1092 832 H108 L74 798 V102 Z" stroke="#9146FF" stroke-width="8" fill="none"/>
+        <rect x="88" y="18" width="90" height="34" rx="8" fill="#EB0400"/>
+        <text x="133" y="41" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="16" fill="#FFFFFF">● LIVE</text>
+        <rect x="192" y="18" width="170" height="34" rx="8" fill="#27272A" stroke="#9146FF" stroke-width="2"/>
+        <text x="277" y="41" text-anchor="middle" font-family="monospace" font-weight="700" font-size="15" fill="#E9D5FF">👁 4,820 VIEWERS</text>
+        <text x="1112" y="874" text-anchor="end" font-family="monospace" font-weight="700" font-size="17" fill="#C4B5FD">NEW SUB: @PIXEL_FAN ★</text>
+</svg>

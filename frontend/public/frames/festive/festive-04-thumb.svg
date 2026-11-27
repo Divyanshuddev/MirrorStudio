@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M98 70 H1102 A16 16 0 0 1 1118 86 V814 A16 16 0 0 1 1102 830 H98 A16 16 0 0 1 82 814 V86 A16 16 0 0 1 98 70 Z" fill="#14452F" fill-rule="evenodd"/>
+        <rect x="82" y="70" width="1036" height="760" rx="16" fill="none" stroke="#D4AF37" stroke-width="6" />
+        <g ><ellipse cx="52" cy="48" rx="28" ry="12" transform="rotate(-25 52 48)" fill="#15803D"/><ellipse cx="58" cy="68" rx="28" ry="12" transform="rotate(35 58 68)" fill="#166534"/><circle cx="40" cy="56" r="7" fill="#DC2626"/><circle cx="52" cy="46" r="7" fill="#DC2626"/><circle cx="52" cy="64" r="7" fill="#DC2626"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><ellipse cx="52" cy="48" rx="28" ry="12" transform="rotate(-25 52 48)" fill="#15803D"/><ellipse cx="58" cy="68" rx="28" ry="12" transform="rotate(35 58 68)" fill="#166534"/><circle cx="40" cy="56" r="7" fill="#DC2626"/><circle cx="52" cy="46" r="7" fill="#DC2626"/><circle cx="52" cy="64" r="7" fill="#DC2626"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><ellipse cx="52" cy="48" rx="28" ry="12" transform="rotate(-25 52 48)" fill="#15803D"/><ellipse cx="58" cy="68" rx="28" ry="12" transform="rotate(35 58 68)" fill="#166534"/><circle cx="40" cy="56" r="7" fill="#DC2626"/><circle cx="52" cy="46" r="7" fill="#DC2626"/><circle cx="52" cy="64" r="7" fill="#DC2626"/></g>
+<g transform="translate(0,900) scale(1,-1)"><ellipse cx="52" cy="48" rx="28" ry="12" transform="rotate(-25 52 48)" fill="#15803D"/><ellipse cx="58" cy="68" rx="28" ry="12" transform="rotate(35 58 68)" fill="#166534"/><circle cx="40" cy="56" r="7" fill="#DC2626"/><circle cx="52" cy="46" r="7" fill="#DC2626"/><circle cx="52" cy="64" r="7" fill="#DC2626"/></g>
+</svg>

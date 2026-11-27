@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M96 66 H1104 A20 20 0 0 1 1124 86 V814 A20 20 0 0 1 1104 834 H96 A20 20 0 0 1 76 814 V86 A20 20 0 0 1 96 66 Z" fill="#FEF3C7" fill-opacity="0.92" fill-rule="evenodd"/>
+        <line x1="20" y1="12" x2="1180" y2="12" stroke="#92400E" stroke-width="4"/>
+        <polygon points="40,12 84,12 62,54" fill="#EF4444"/><polygon points="96,12 140,12 118,54" fill="#F59E0B"/><polygon points="152,12 196,12 174,54" fill="#10B981"/><polygon points="208,12 252,12 230,54" fill="#3B82F6"/><polygon points="264,12 308,12 286,54" fill="#EC4899"/><polygon points="320,12 364,12 342,54" fill="#EF4444"/><polygon points="376,12 420,12 398,54" fill="#F59E0B"/><polygon points="432,12 476,12 454,54" fill="#10B981"/><polygon points="488,12 532,12 510,54" fill="#3B82F6"/><polygon points="544,12 588,12 566,54" fill="#EC4899"/><polygon points="600,12 644,12 622,54" fill="#EF4444"/><polygon points="656,12 700,12 678,54" fill="#F59E0B"/><polygon points="712,12 756,12 734,54" fill="#10B981"/><polygon points="768,12 812,12 790,54" fill="#3B82F6"/><polygon points="824,12 868,12 846,54" fill="#EC4899"/><polygon points="880,12 924,12 902,54" fill="#EF4444"/><polygon points="936,12 980,12 958,54" fill="#F59E0B"/><polygon points="992,12 1036,12 1014,54" fill="#10B981"/><polygon points="1048,12 1092,12 1070,54" fill="#3B82F6"/><polygon points="1104,12 1148,12 1126,54" fill="#EC4899"/>
+        <rect x="76" y="66" width="1048" height="768" rx="20" fill="none" stroke="#F59E0B" stroke-width="4" />
+</svg>

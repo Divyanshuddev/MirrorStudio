@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+        <linearGradient id="reelGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F97316"/><stop offset="50%" stop-color="#EC4899"/><stop offset="100%" stop-color="#8B5CF6"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M98 66 H1102 A28 28 0 0 1 1130 94 V786 A28 28 0 0 1 1102 814 H98 A28 28 0 0 1 70 786 V94 A28 28 0 0 1 98 66 Z" fill="#14111A" fill-opacity="0.88" fill-rule="evenodd"/>
+        <rect x="70" y="66" width="1060" height="748" rx="28" fill="none" stroke="url(#reelGrad)" stroke-width="7" />
+        <rect x="515" y="18" width="170" height="34" rx="17" fill="url(#reelGrad)"/>
+        <text x="600" y="41" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="15" fill="#FFFFFF">REELS · TRENDING</text>
+        <rect x="440" y="848" width="14" height="16" rx="7" fill="url(#reelGrad)"/><rect x="478" y="842" width="14" height="28" rx="7" fill="url(#reelGrad)"/><rect x="516" y="837" width="14" height="38" rx="7" fill="url(#reelGrad)"/><rect x="554" y="845" width="14" height="22" rx="7" fill="url(#reelGrad)"/><rect x="592" y="835" width="14" height="42" rx="7" fill="url(#reelGrad)"/><rect x="630" y="841" width="14" height="30" rx="7" fill="url(#reelGrad)"/><rect x="668" y="847" width="14" height="18" rx="7" fill="url(#reelGrad)"/><rect x="706" y="839" width="14" height="34" rx="7" fill="url(#reelGrad)"/><rect x="744" y="844" width="14" height="24" rx="7" fill="url(#reelGrad)"/>
+</svg>

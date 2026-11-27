@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M76 58 H1124 A8 8 0 0 1 1132 66 V834 A8 8 0 0 1 1124 842 H76 A8 8 0 0 1 68 834 V66 A8 8 0 0 1 76 58 Z" fill="#111827" fill-opacity="0.72" fill-rule="evenodd"/>
+        <text x="96" y="42" font-family="monospace" font-weight="700" font-size="22" fill="#22C55E">PLAY ▶</text>
+        <text x="1104" y="42" text-anchor="end" font-family="monospace" font-weight="700" font-size="20" fill="#FFFFFF">CH-03 · SP</text>
+        <text x="96" y="874" font-family="monospace" font-size="18" fill="#E5E7EB">00:12:48:04</text>
+        <g ><path d="M24 90 V24 H90" stroke="#FFFFFF" stroke-width="5" fill="none"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><path d="M24 90 V24 H90" stroke="#FFFFFF" stroke-width="5" fill="none"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><path d="M24 90 V24 H90" stroke="#FFFFFF" stroke-width="5" fill="none"/></g>
+<g transform="translate(0,900) scale(1,-1)"><path d="M24 90 V24 H90" stroke="#FFFFFF" stroke-width="5" fill="none"/></g>
+</svg>

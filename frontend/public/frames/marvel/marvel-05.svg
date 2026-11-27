@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M92 68 H1108 A10 10 0 0 1 1118 78 V822 A10 10 0 0 1 1108 832 H92 A10 10 0 0 1 82 822 V78 A10 10 0 0 1 92 68 Z" fill="#334155" fill-rule="evenodd"/>
+        <rect x="82" y="68" width="1036" height="764" rx="10" fill="none" stroke="#38BDF8" stroke-width="6" />
+        <g ><polygon points="36,16 64,16 48,48 72,48 30,96 44,58 24,58" fill="#7DD3FC"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><polygon points="36,16 64,16 48,48 72,48 30,96 44,58 24,58" fill="#7DD3FC"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><polygon points="36,16 64,16 48,48 72,48 30,96 44,58 24,58" fill="#7DD3FC"/></g>
+<g transform="translate(0,900) scale(1,-1)"><polygon points="36,16 64,16 48,48 72,48 30,96 44,58 24,58" fill="#7DD3FC"/></g>
+</svg>

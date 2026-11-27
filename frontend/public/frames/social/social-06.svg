@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M96 64 H1104 A28 28 0 0 1 1132 92 V808 A28 28 0 0 1 1104 836 H96 A28 28 0 0 1 68 808 V92 A28 28 0 0 1 96 64 Z" fill="#FFFC00" fill-rule="evenodd"/>
+        <rect x="68" y="64" width="1064" height="772" rx="28" fill="none" stroke="#111111" stroke-width="5" />
+        <rect x="86" y="16" width="170" height="36" rx="18" fill="#111111"/>
+        <text x="171" y="40" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="16" fill="#FFFC00">🔥 365 STREAK</text>
+        <rect x="930" y="16" width="184" height="36" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+        <text x="1022" y="40" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="16" fill="#111111">SNAP · 2s</text>
+        <rect x="0" y="726" width="1200" height="58" fill="#111111" opacity="0.0"/>
+        <text x="600" y="876" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="22" fill="#111111">Feeling Iconic Today ✨</text>
+</svg>

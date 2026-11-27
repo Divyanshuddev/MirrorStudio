@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M84 62 H1116 A10 10 0 0 1 1126 72 V828 A10 10 0 0 1 1116 838 H84 A10 10 0 0 1 74 828 V72 A10 10 0 0 1 84 62 Z" fill="#E2E8F0" fill-opacity="0.88" fill-rule="evenodd"/>
+        <rect x="74" y="62" width="1052" height="776" rx="10" fill="none" stroke="#334155" stroke-width="4" />
+        <rect x="520" y="14" width="160" height="34" rx="17" fill="#DC2626"/>
+        <circle cx="550" cy="31" r="6" fill="#FFFFFF"/>
+        <text x="612" y="37" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">ON AIR</text>
+</svg>

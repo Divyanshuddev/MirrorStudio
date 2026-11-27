@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="rGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F8E7A8"/><stop offset="45%" stop-color="#C29438"/><stop offset="100%" stop-color="#8B6318"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M152 74 H1048 L1112 138 V762 L1048 826 H152 L88 762 V138 Z" fill="#164E38" fill-rule="evenodd"/>
+        <path d="M152 74 H1048 L1112 138 V762 L1048 826 H152 L88 762 V138 Z" stroke="url(#rGold)" stroke-width="12" fill="none"/>
+        <path d="M132 34 H1068 L1164 130 V770 L1068 866 H132 L36 770 V130 Z" stroke="#F8E7A8" stroke-width="3" fill="none"/>
+        <polygon points="600,20 622,38 600,56 578,38" fill="#22C55E" stroke="#FFF3C4" stroke-width="3"/>
+        <polygon points="600,844 622,862 600,880 578,862" fill="#22C55E" stroke="#FFF3C4" stroke-width="3"/>
+</svg>

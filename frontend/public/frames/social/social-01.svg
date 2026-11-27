@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stop-color="#FCAF45"/><stop offset="45%" stop-color="#E1306C"/><stop offset="100%" stop-color="#833AB4"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M82 92 H1118 A10 10 0 0 1 1128 102 V788 A10 10 0 0 1 1118 798 H82 A10 10 0 0 1 72 788 V102 A10 10 0 0 1 82 92 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+        <rect x="72" y="92" width="1056" height="706" rx="10" fill="none" stroke="#E5E7EB" stroke-width="2" />
+        <!-- Top IG Header -->
+        <circle cx="104" cy="46" r="24" fill="none" stroke="url(#igGrad)" stroke-width="5"/>
+        <circle cx="104" cy="46" r="17" fill="#18181B"/>
+        <text x="142" y="42" font-family="sans-serif" font-weight="700" font-size="20" fill="#111827">mirror.studio</text>
+        <text x="142" y="64" font-family="sans-serif" font-size="14" fill="#6B7280">Photo Booth · Live</text>
+        <circle cx="1102" cy="46" r="3" fill="#111827"/><circle cx="1114" cy="46" r="3" fill="#111827"/><circle cx="1126" cy="46" r="3" fill="#111827"/>
+        <!-- Bottom Engagement Bar -->
+        <path d="M88 836 C82 824 68 826 68 838 C68 850 88 864 88 864 C88 864 108 850 108 838 C108 826 94 824 88 836 Z" fill="#EF4444"/>
+        <circle cx="144" cy="844" r="14" stroke="#111827" stroke-width="3.5" fill="none"/>
+        <polygon points="184,832 214,844 188,860 192,846" stroke="#111827" stroke-width="3.5" fill="none"/>
+        <path d="M1102 828 H1128 V864 L1115 852 L1102 864 Z" stroke="#111827" stroke-width="3.5" fill="none"/>
+        <text x="242" y="852" font-family="sans-serif" font-weight="700" font-size="18" fill="#111827">12,480 likes · #MirrorStudio</text>
+</svg>

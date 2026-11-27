@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M132 68 H1068 A52 52 0 0 1 1120 120 V780 A52 52 0 0 1 1068 832 H132 A52 52 0 0 1 80 780 V120 A52 52 0 0 1 132 68 Z" fill="#F472B6" fill-rule="evenodd"/>
+        <rect x="80" y="68" width="1040" height="764" rx="52" fill="none" stroke="#18181B" stroke-width="8" />
+        <rect x="20" y="18" width="1160" height="864" rx="64" fill="none" stroke="#18181B" stroke-width="6" />
+        <path d="M90 32 H260" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+        <path d="M290 32 H330" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

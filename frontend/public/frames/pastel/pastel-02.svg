@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <pattern id="gingham" width="44" height="44" patternUnits="userSpaceOnUse">
+          <rect width="44" height="44" fill="#FFF0F5"/>
+          <rect width="22" height="44" fill="#FBCFE8" opacity="0.65"/>
+          <rect width="44" height="22" fill="#F9A8D4" opacity="0.45"/>
+        </pattern>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M106 70 H1094 A24 24 0 0 1 1118 94 V806 A24 24 0 0 1 1094 830 H106 A24 24 0 0 1 82 806 V94 A24 24 0 0 1 106 70 Z" fill="url(#gingham)" fill-rule="evenodd"/>
+        <rect x="82" y="70" width="1036" height="760" rx="24" fill="none" stroke="#F472B6" stroke-width="6" />
+        <g ><ellipse cx="48" cy="54" rx="16" ry="20" fill="#FB7185"/><path d="M34 38 Q48 26 62 38 Z" fill="#4ADE80"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><ellipse cx="48" cy="54" rx="16" ry="20" fill="#FB7185"/><path d="M34 38 Q48 26 62 38 Z" fill="#4ADE80"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><ellipse cx="48" cy="54" rx="16" ry="20" fill="#FB7185"/><path d="M34 38 Q48 26 62 38 Z" fill="#4ADE80"/></g>
+<g transform="translate(0,900) scale(1,-1)"><ellipse cx="48" cy="54" rx="16" ry="20" fill="#FB7185"/><path d="M34 38 Q48 26 62 38 Z" fill="#4ADE80"/></g>
+</svg>

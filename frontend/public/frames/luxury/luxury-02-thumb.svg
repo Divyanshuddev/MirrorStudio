@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+        <linearGradient id="goldMain" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F6E3A6"/><stop offset="28%" stop-color="#C99E48"/>
+          <stop offset="52%" stop-color="#FFF0BC"/><stop offset="76%" stop-color="#A67B28"/><stop offset="100%" stop-color="#E8C975"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M110 78 H1090 A18 18 0 0 1 1108 96 V804 A18 18 0 0 1 1090 822 H110 A18 18 0 0 1 92 804 V96 A18 18 0 0 1 110 78 Z" fill="url(#goldMain)" fill-rule="evenodd"/>
+        <rect x="30" y="26" width="1140" height="848" rx="14" fill="none" stroke="#7C5818" stroke-width="5" />
+        <rect x="64" y="54" width="1072" height="792" rx="16" fill="none" stroke="#FFF2C2" stroke-width="3" />
+        <rect x="92" y="78" width="1016" height="744" rx="18" fill="none" stroke="#6E4C12" stroke-width="4" />
+        <g ><path d="M16 110 C16 40 40 16 110 16 C70 28 52 46 44 82 C68 62 94 56 128 56 C78 72 60 94 54 134 Z" fill="#FFF3C4" stroke="#7E5918" stroke-width="2.5"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><path d="M16 110 C16 40 40 16 110 16 C70 28 52 46 44 82 C68 62 94 56 128 56 C78 72 60 94 54 134 Z" fill="#FFF3C4" stroke="#7E5918" stroke-width="2.5"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><path d="M16 110 C16 40 40 16 110 16 C70 28 52 46 44 82 C68 62 94 56 128 56 C78 72 60 94 54 134 Z" fill="#FFF3C4" stroke="#7E5918" stroke-width="2.5"/></g>
+<g transform="translate(0,900) scale(1,-1)"><path d="M16 110 C16 40 40 16 110 16 C70 28 52 46 44 82 C68 62 94 56 128 56 C78 72 60 94 54 134 Z" fill="#FFF3C4" stroke="#7E5918" stroke-width="2.5"/></g>
+</svg>

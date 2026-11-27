@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M124 70 H1076 A40 40 0 0 1 1116 110 V790 A40 40 0 0 1 1076 830 H124 A40 40 0 0 1 84 790 V110 A40 40 0 0 1 124 70 Z" fill="#F5F0E1" fill-rule="evenodd"/>
+        <rect x="84" y="70" width="1032" height="760" rx="40" fill="none" stroke="#18181B" stroke-width="12" />
+        <rect x="14" y="14" width="1172" height="872" rx="50" fill="none" stroke="#18181B" stroke-width="10" />
+        <g ><circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="#18181B" stroke-width="5"/><line x1="42" y1="36" x2="42" y2="54" stroke="#18181B" stroke-width="3"/><line x1="58" y1="36" x2="58" y2="54" stroke="#18181B" stroke-width="3"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="#18181B" stroke-width="5"/><line x1="42" y1="36" x2="42" y2="54" stroke="#18181B" stroke-width="3"/><line x1="58" y1="36" x2="58" y2="54" stroke="#18181B" stroke-width="3"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="#18181B" stroke-width="5"/><line x1="42" y1="36" x2="42" y2="54" stroke="#18181B" stroke-width="3"/><line x1="58" y1="36" x2="58" y2="54" stroke="#18181B" stroke-width="3"/></g>
+<g transform="translate(0,900) scale(1,-1)"><circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="#18181B" stroke-width="5"/><line x1="42" y1="36" x2="42" y2="54" stroke="#18181B" stroke-width="3"/><line x1="58" y1="36" x2="58" y2="54" stroke="#18181B" stroke-width="3"/></g>
+</svg>

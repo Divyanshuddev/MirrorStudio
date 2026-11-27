@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M94 72 H1106 A8 8 0 0 1 1114 80 V820 A8 8 0 0 1 1106 828 H94 A8 8 0 0 1 86 820 V80 A8 8 0 0 1 94 72 Z" fill="#18181B" fill-rule="evenodd"/>
+        <rect x="24" y="14" width="56" height="52" fill="#166534" stroke="#86EFAC" stroke-width="3"/>
+        <text x="52" y="48" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">Mi</text>
+        <rect x="1120" y="834" width="56" height="52" fill="#166534" stroke="#86EFAC" stroke-width="3"/>
+        <text x="1148" y="868" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">St</text>
+        <rect x="86" y="72" width="1028" height="756" rx="8" fill="none" stroke="#22C55E" stroke-width="4" />
+</svg>

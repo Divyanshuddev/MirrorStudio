@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M160 72 H1040 L1112 144 V756 L1040 828 H160 L88 756 V144 Z" fill="#F4EFE6" fill-rule="evenodd"/>
+        <polygon points="0,0 600,0 160,72 88,144" fill="#E07A5F" opacity="0.85"/>
+        <polygon points="1200,0 600,0 1040,72 1112,144" fill="#3D405B" opacity="0.85"/>
+        <polygon points="0,900 600,900 160,828 88,756" fill="#81B29A" opacity="0.85"/>
+        <polygon points="1200,900 600,900 1040,828 1112,756" fill="#F2CC8F" opacity="0.9"/>
+</svg>

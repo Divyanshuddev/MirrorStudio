@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#CAA06E"/><stop offset="50%" stop-color="#B0814E"/><stop offset="100%" stop-color="#8C6235"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M94 76 H1106 A6 6 0 0 1 1112 82 V818 A6 6 0 0 1 1106 824 H94 A6 6 0 0 1 88 818 V82 A6 6 0 0 1 94 76 Z" fill="url(#w2)" fill-rule="evenodd"/>
+        <path d="M0 0 L88 76 M1200 0 L1112 76 M0 900 L88 824 M1200 900 L1112 824" stroke="#5A3C1E" stroke-width="3" opacity="0.6"/>
+        <rect x="34" y="30" width="1132" height="840" rx="4" fill="none" stroke="#DFBC8E" stroke-width="3" />
+        <rect x="64" y="56" width="1072" height="788" rx="4" fill="none" stroke="#6F4B26" stroke-width="5" />
+        <rect x="88" y="76" width="1024" height="748" rx="6" fill="none" stroke="#4A2E14" stroke-width="4" />
+        <circle cx="48" cy="44" r="6" fill="#5A3C1E"/><circle cx="1152" cy="44" r="6" fill="#5A3C1E"/>
+        <circle cx="48" cy="856" r="6" fill="#5A3C1E"/><circle cx="1152" cy="856" r="6" fill="#5A3C1E"/>
+</svg>

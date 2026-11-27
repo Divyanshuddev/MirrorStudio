@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <pattern id="halftone" width="20" height="20" patternUnits="userSpaceOnUse">
+          <rect width="20" height="20" fill="#FACC15"/>
+          <circle cx="10" cy="10" r="5" fill="#EF4444"/>
+        </pattern>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M90 70 H1110 A8 8 0 0 1 1118 78 V822 A8 8 0 0 1 1110 830 H90 A8 8 0 0 1 82 822 V78 A8 8 0 0 1 90 70 Z" fill="url(#halftone)" fill-rule="evenodd"/>
+        <rect x="82" y="70" width="1036" height="760" rx="8" fill="none" stroke="#111111" stroke-width="8" />
+        <rect x="12" y="12" width="1176" height="876" rx="8" fill="none" stroke="#111111" stroke-width="8" />
+        <polygon points="1050,18 1175,38 1140,86 1020,66" fill="#3B82F6" stroke="#111111" stroke-width="4"/>
+        <text x="1098" y="60" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="22" fill="#FFFFFF">SNAP!</text>
+</svg>

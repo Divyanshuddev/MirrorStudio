@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M100 68 H1100 A18 18 0 0 1 1118 86 V814 A18 18 0 0 1 1100 832 H100 A18 18 0 0 1 82 814 V86 A18 18 0 0 1 100 68 Z" fill="#B91C1C" fill-rule="evenodd"/>
+        <rect x="82" y="68" width="1036" height="764" rx="18" fill="none" stroke="#1D4ED8" stroke-width="12" />
+        <g ><path d="M0 0 L110 70 M0 0 L70 110 M0 0 L130 20 M0 0 L20 130" stroke="#F8FAFC" stroke-width="2.5"/><path d="M35 0 Q30 30 0 35 M70 0 Q60 60 0 70 M105 0 Q88 88 0 105" stroke="#F8FAFC" stroke-width="2" fill="none"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><path d="M0 0 L110 70 M0 0 L70 110 M0 0 L130 20 M0 0 L20 130" stroke="#F8FAFC" stroke-width="2.5"/><path d="M35 0 Q30 30 0 35 M70 0 Q60 60 0 70 M105 0 Q88 88 0 105" stroke="#F8FAFC" stroke-width="2" fill="none"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><path d="M0 0 L110 70 M0 0 L70 110 M0 0 L130 20 M0 0 L20 130" stroke="#F8FAFC" stroke-width="2.5"/><path d="M35 0 Q30 30 0 35 M70 0 Q60 60 0 70 M105 0 Q88 88 0 105" stroke="#F8FAFC" stroke-width="2" fill="none"/></g>
+<g transform="translate(0,900) scale(1,-1)"><path d="M0 0 L110 70 M0 0 L70 110 M0 0 L130 20 M0 0 L20 130" stroke="#F8FAFC" stroke-width="2.5"/><path d="M35 0 Q30 30 0 35 M70 0 Q60 60 0 70 M105 0 Q88 88 0 105" stroke="#F8FAFC" stroke-width="2" fill="none"/></g>
+</svg>

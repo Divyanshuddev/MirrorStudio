@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M124 68 H1076 A44 44 0 0 1 1120 112 V788 A44 44 0 0 1 1076 832 H124 A44 44 0 0 1 80 788 V112 A44 44 0 0 1 124 68 Z" fill="#FFF1F2" fill-opacity="0.92" fill-rule="evenodd"/>
+        <rect x="80" y="68" width="1040" height="764" rx="44" fill="none" stroke="#FB7185" stroke-width="5" />
+        <path d="M24 440 L48 415 M36 452 L60 427 M48 464 L72 439" stroke="#FB7185" stroke-width="5" stroke-linecap="round"/>
+        <path d="M1128 440 L1152 415 M1140 452 L1164 427 M1152 464 L1176 439" stroke="#FB7185" stroke-width="5" stroke-linecap="round"/>
+        <g ><polygon points="52.0,30.0 56.2,47.8 74.0,52.0 56.2,56.2 52.0,74.0 47.8,56.2 30.0,52.0 47.8,47.8" fill="#FACC15"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><polygon points="52.0,30.0 56.2,47.8 74.0,52.0 56.2,56.2 52.0,74.0 47.8,56.2 30.0,52.0 47.8,47.8" fill="#FACC15"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><polygon points="52.0,30.0 56.2,47.8 74.0,52.0 56.2,56.2 52.0,74.0 47.8,56.2 30.0,52.0 47.8,47.8" fill="#FACC15"/></g>
+<g transform="translate(0,900) scale(1,-1)"><polygon points="52.0,30.0 56.2,47.8 74.0,52.0 56.2,56.2 52.0,74.0 47.8,56.2 30.0,52.0 47.8,47.8" fill="#FACC15"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M104 82 H1096 A28 28 0 0 1 1124 110 V788 A28 28 0 0 1 1096 816 H104 A28 28 0 0 1 76 788 V110 A28 28 0 0 1 104 82 Z" fill="#FAF8F5" fill-rule="evenodd"/>
+        <rect x="76" y="82" width="1048" height="734" rx="28" fill="none" stroke="#E5E0D8" stroke-width="3" />
+        <rect x="984" y="20" width="136" height="44" rx="22" fill="#E60023"/>
+        <text x="1052" y="49" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#FFFFFF">Save</text>
+        <text x="86" y="50" font-family="sans-serif" font-weight="800" font-size="22" fill="#111827">📌 Mirror Aesthetic Board</text>
+        <text x="86" y="864" font-family="sans-serif" font-weight="600" font-size="18" fill="#4B5563">Saved to: Studio Inspiration · 14.2k pins</text>
+</svg>

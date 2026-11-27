@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M106 68 H1094 A24 24 0 0 1 1118 92 V808 A24 24 0 0 1 1094 832 H106 A24 24 0 0 1 82 808 V92 A24 24 0 0 1 106 68 Z" fill="#78350F" fill-rule="evenodd"/>
+        <rect x="82" y="68" width="1036" height="764" rx="24" fill="none" stroke="#F59E0B" stroke-width="6" />
+        <g ><ellipse cx="52" cy="54" rx="26" ry="20" fill="#EA580C" stroke="#FDBA74" stroke-width="2"/><rect x="49" y="28" width="6" height="10" fill="#65A30D"/></g>
+<g transform="translate(1200,0) scale(-1,1)"><ellipse cx="52" cy="54" rx="26" ry="20" fill="#EA580C" stroke="#FDBA74" stroke-width="2"/><rect x="49" y="28" width="6" height="10" fill="#65A30D"/></g>
+<g transform="translate(1200,900) scale(-1,-1)"><ellipse cx="52" cy="54" rx="26" ry="20" fill="#EA580C" stroke="#FDBA74" stroke-width="2"/><rect x="49" y="28" width="6" height="10" fill="#65A30D"/></g>
+<g transform="translate(0,900) scale(1,-1)"><ellipse cx="52" cy="54" rx="26" ry="20" fill="#EA580C" stroke="#FDBA74" stroke-width="2"/><rect x="49" y="28" width="6" height="10" fill="#65A30D"/></g>
+</svg>

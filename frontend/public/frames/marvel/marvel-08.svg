@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+        <linearGradient id="mGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#FDE047"/><stop offset="50%" stop-color="#CA8A04"/><stop offset="100%" stop-color="#854D0E"/>
+        </linearGradient>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M100 72 H1100 A16 16 0 0 1 1116 88 V812 A16 16 0 0 1 1100 828 H100 A16 16 0 0 1 84 812 V88 A16 16 0 0 1 100 72 Z" fill="url(#mGold)" fill-rule="evenodd"/>
+        <rect x="84" y="72" width="1032" height="756" rx="16" fill="none" stroke="#422006" stroke-width="5" />
+        <ellipse cx="350" cy="36" rx="18" ry="13" fill="#A855F7" stroke="#FFFBEB" stroke-width="3"/><ellipse cx="450" cy="36" rx="18" ry="13" fill="#3B82F6" stroke="#FFFBEB" stroke-width="3"/><ellipse cx="550" cy="36" rx="18" ry="13" fill="#EF4444" stroke="#FFFBEB" stroke-width="3"/><ellipse cx="650" cy="36" rx="18" ry="13" fill="#F97316" stroke="#FFFBEB" stroke-width="3"/><ellipse cx="750" cy="36" rx="18" ry="13" fill="#22C55E" stroke="#FFFBEB" stroke-width="3"/><ellipse cx="850" cy="36" rx="18" ry="13" fill="#FACC15" stroke="#FFFBEB" stroke-width="3"/>
+</svg>

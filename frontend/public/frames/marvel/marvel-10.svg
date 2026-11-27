@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M88 78 H1112 A4 4 0 0 1 1116 82 V822 A4 4 0 0 1 1112 826 H88 A4 4 0 0 1 84 822 V82 A4 4 0 0 1 88 78 Z" fill="#F8FAFC" fill-rule="evenodd"/>
+        <rect x="0" y="0" width="1200" height="78" fill="#DC2626"/>
+        <rect x="20" y="12" width="110" height="54" fill="#FACC15" stroke="#111111" stroke-width="4"/>
+        <text x="75" y="47" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="22" fill="#111111">25¢</text>
+        <text x="600" y="52" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="34" fill="#FFFFFF" letter-spacing="4">HERO STUDIO COMICS</text>
+        <rect x="84" y="78" width="1032" height="748" rx="4" fill="none" stroke="#111111" stroke-width="6" />
+</svg>

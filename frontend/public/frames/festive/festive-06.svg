@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M98 72 H1102 A12 12 0 0 1 1114 84 V816 A12 12 0 0 1 1102 828 H98 A12 12 0 0 1 86 816 V84 A12 12 0 0 1 98 72 Z" fill="#991B1B" fill-rule="evenodd"/>
+        <rect x="86" y="72" width="1028" height="756" rx="12" fill="none" stroke="#FBBF24" stroke-width="6" />
+        <g transform="translate(0,0)"><line x1="62" y1="0" x2="62" y2="28" stroke="#FBBF24" stroke-width="3"/><ellipse cx="62" cy="64" rx="28" ry="34" fill="#DC2626" stroke="#FBBF24" stroke-width="3"/><line x1="62" y1="30" x2="62" y2="98" stroke="#FBBF24" stroke-width="2"/><line x1="62" y1="98" x2="62" y2="124" stroke="#FBBF24" stroke-width="4"/></g>
+        <g transform="translate(1076,0)"><line x1="62" y1="0" x2="62" y2="28" stroke="#FBBF24" stroke-width="3"/><ellipse cx="62" cy="64" rx="28" ry="34" fill="#DC2626" stroke="#FBBF24" stroke-width="3"/><line x1="62" y1="30" x2="62" y2="98" stroke="#FBBF24" stroke-width="2"/><line x1="62" y1="98" x2="62" y2="124" stroke="#FBBF24" stroke-width="4"/></g>
+</svg>

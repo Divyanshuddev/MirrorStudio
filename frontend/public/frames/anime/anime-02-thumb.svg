@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+
+  <defs>
+    <linearGradient id="__mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe6ec"/>
+      <stop offset="45%" stop-color="#f7f5f0"/>
+      <stop offset="65%" stop-color="#e5ebf0"/>
+      <stop offset="100%" stop-color="#cfd8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#__mirrorGlass)"/>
+  <path d="M180 0 L420 0 L120 900 L0 900 L0 640 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M470 0 L540 0 L240 900 L170 900 Z" fill="#ffffff" opacity="0.32"/>
+
+  <defs>
+
+        <pattern id="mangaDots" width="12" height="12" patternUnits="userSpaceOnUse">
+          <rect width="12" height="12" fill="#FFFFFF"/>
+          <circle cx="6" cy="6" r="2.2" fill="#18181B" opacity="0.4"/>
+        </pattern>
+  </defs>
+
+        <path d="M0 0 H1200 V900 H0 Z M88 72 H1112 A2 2 0 0 1 1114 74 V826 A2 2 0 0 1 1112 828 H88 A2 2 0 0 1 86 826 V74 A2 2 0 0 1 88 72 Z" fill="url(#mangaDots)" fill-rule="evenodd"/>
+        <rect x="86" y="72" width="1028" height="756" rx="2" fill="none" stroke="#18181B" stroke-width="8" />
+        <rect x="14" y="14" width="1172" height="872" rx="2" fill="none" stroke="#18181B" stroke-width="6" />
+        <rect x="34" y="24" width="150" height="36" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+        <text x="109" y="48" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="16" fill="#18181B">CHAPTER 01</text>
+</svg>
